@@ -79,7 +79,7 @@
 	</a><br>
 	<picture>
 		<source srcset="out/also-dark.svg" media="(prefers-color-scheme: dark)">
-		<img src="out/also-light.svg" width="100%" height="40" alt="Also built, six more">
+		<img src="out/also-light.svg" width="100%" height="40" alt="Also built, five more">
 	</picture><br>
 	<!--<a href="https://github.com/zoasr/lastfm-ts-api">
 		<picture>
@@ -109,12 +109,6 @@
 		<picture>
 			<source srcset="out/libmatrix-dark.svg" media="(prefers-color-scheme: dark)">
 			<img src="out/libmatrix-light.svg" width="100%" height="60" alt="libmatrix: matrix computations in C++.">
-		</picture>
-	</a><br>
-	<a href="https://cryptofix-landing.vercel.app">
-		<picture>
-			<source srcset="out/cryptofix-landing-dark.svg" media="(prefers-color-scheme: dark)">
-			<img src="out/cryptofix-landing-light.svg" width="100%" height="60" alt="cryptofix-landing: landing page for a blockchain ad agency. React, TanStack.">
 		</picture>
 	</a><br>
 	<a href="https://github.com/zoasr/intlayer-zed-extension">

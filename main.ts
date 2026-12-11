@@ -163,14 +163,6 @@ const files: fileProps[] = [
 		width: "100%",
 	},
 	{
-		name: "cryptofix-landing",
-		html: "./src/cryptofix-landing.html",
-		out: "./out/cryptofix-landing.svg",
-		sass: "./src/rows.scss",
-		height: "60px",
-		width: "100%",
-	},
-	{
 		name: "intlayer-zed-extension",
 		html: "./src/intlayer-zed-extension.html",
 		out: "./out/intlayer-zed-extension.svg",
