@@ -33,6 +33,10 @@
 }
 
 .name {
+  /* titles never shrink: the description (min-width: 0) absorbs any
+     squeeze and ellipsizes first, so a name like machlist or captr
+     cannot be flexed down to a stub on narrow viewports */
+  flex: none;
   font-size: var(--text-name);
   font-weight: 600;
   line-height: 1.1;
@@ -115,18 +119,38 @@
     gap: var(--space-xs);
   }
 
+  /* compact rows have no index column. This must outrank the .row rule
+     above, or the body lands in the 28px index track and its flex
+     children shrink to zero width, leaving only the icon */
+  .row.row--compact {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .row-page {
+    padding-inline: var(--space-md);
+  }
+
   .meta {
     display: none;
   }
 
+  /* stack the description under the name (icon + name on line one) so
+     the title gets the full row width instead of racing the
+     description for it; two description lines fit the fixed banner
+     heights (76px main rows, 60px compact) */
+  .body {
+    flex-wrap: wrap;
+    row-gap: 3px;
+  }
+
   .name {
-    max-width: 100%;
     font-size: 16px;
-    white-space: normal;
+    white-space: nowrap;
+    overflow: visible;
   }
 
   .desc {
-    max-width: 100%;
+    flex: 1 1 100%;
     font-size: 13px;
     white-space: normal;
     display: -webkit-box;
@@ -140,6 +164,6 @@
 
   .row--compact .desc {
     font-size: var(--text-meta);
-    -webkit-line-clamp: 1;
+    -webkit-line-clamp: 2;
   }
 }
