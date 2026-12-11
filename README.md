@@ -26,14 +26,14 @@
 <p align="left">
 	<picture>
 		<source srcset="out/header-dark.svg" media="(prefers-color-scheme: dark)">
-		<img src="out/header-light.svg" width="100%" height="520" alt="zoasr monogram logo, Zeyad — a Giza-based developer making web apps, npm packages and p5 sketches. 2,982 contributions in the last 12 months, drawn in ember.">
+		<img src="out/header-light.svg" width="100%" height="520" alt="zoasr monogram logo, Full-Stack Web Developer with 5+ years building web apps, dashboards and mobile apps. 2,982 contributions in the last 12 months, drawn in navy.">
 	</picture>
 </p>
 
 <p align="left">
 	<picture>
 		<source srcset="out/work-dark.svg" media="(prefers-color-scheme: dark)">
-		<img src="out/work-light.svg" width="100%" height="40" alt="Selected work, six projects">
+		<img src="out/work-light.svg" width="100%" height="40" alt="Selected work, seven projects">
 	</picture><br>
 	<a href="https://lastfm-viewer.vercel.app/">
 		<picture>
@@ -69,6 +69,12 @@
 		<picture>
 			<source srcset="out/machlist-dark.svg" media="(prefers-color-scheme: dark)">
 			<img src="out/machlist-light.svg" width="100%" height="76" alt="machlist: bilingual industrial equipment showcase. Astro, MDX.">
+		</picture>
+	</a><br>
+	<a href="https://github.com/zoasr/captr">
+		<picture>
+			<source srcset="out/captr-dark.svg" media="(prefers-color-scheme: dark)">
+			<img src="out/captr-light.svg" width="100%" height="76" alt="captr: offline screen translator that renders translations in place. Tauri, Rust, React.">
 		</picture>
 	</a><br>
 	<picture>
@@ -109,6 +115,12 @@
 		<picture>
 			<source srcset="out/cryptofix-landing-dark.svg" media="(prefers-color-scheme: dark)">
 			<img src="out/cryptofix-landing-light.svg" width="100%" height="60" alt="cryptofix-landing: landing page for a blockchain ad agency. React, TanStack.">
+		</picture>
+	</a><br>
+	<a href="https://github.com/zoasr/intlayer-zed-extension">
+		<picture>
+			<source srcset="out/intlayer-zed-extension-dark.svg" media="(prefers-color-scheme: dark)">
+			<img src="out/intlayer-zed-extension-light.svg" width="100%" height="60" alt="intlayer-zed-extension: Zed extension running the Intlayer language server. JavaScript, Rust.">
 		</picture>
 	</a>
 </p>

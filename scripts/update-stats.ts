@@ -160,8 +160,8 @@ async function updateReadme(contribFormatted: string, lfmViewerFormatted: string
 
 	// Update header alt text
 	readme = readme.replace(
-		/([\d,]+) contributions in the last 12 months, drawn in ember\./,
-		`${contribFormatted} contributions in the last 12 months, drawn in ember.`,
+		/([\d,]+) contributions in the last 12 months, drawn in navy\./,
+		`${contribFormatted} contributions in the last 12 months, drawn in navy.`,
 	);
 
 	// Update @lastfm-viewer alt text

@@ -3,18 +3,18 @@
 		<div xmlns="http://www.w3.org/1999/xhtml" style="width: 100%; height: 100%">
 			<style>
 			
-				/* Hallmark · v2.0.0 · Ember file view · dark: warm oat ink on GitHub charcoal, ember signal · the contribution grid carries the colour */
+				/* Hallmark · v2.0.0 · Navy file view · dark: white ink on charcoal and PFP navy, tinted navy signal · the contribution grid carries the colour */
 				:root {
-					--color-ink: oklch(94.3% 0.014 53.3);
-					--color-ink-2: oklch(84.3% 0.022 51.5);
-					--color-muted: oklch(64.7% 0.022 53.1);
-					--color-accent: oklch(75.3% 0.155 41.6);
-					--color-focus: oklch(75.3% 0.155 41.6);
-					--color-dot-0: oklch(20.6% 0.011 48.1);
-					--color-dot-1: oklch(28.8% 0.046 42.8);
-					--color-dot-2: oklch(38.8% 0.096 39.8);
-					--color-dot-3: oklch(56.5% 0.164 39.2);
-					--color-dot-4: oklch(72.7% 0.176 41.2);
+					--color-ink: oklch(100% 0 0);
+					--color-ink-2: oklch(90.5% 0.036 277.0);
+					--color-muted: oklch(74.3% 0.095 275.1);
+					--color-accent: oklch(68.9% 0.164 274.0);
+					--color-focus: oklch(68.9% 0.164 274.0);
+					--color-dot-0: oklch(25.1% 0.068 272.3);
+					--color-dot-1: oklch(31.5% 0.089 272.6);
+					--color-dot-2: oklch(42.5% 0.120 271.6);
+					--color-dot-3: oklch(57.3% 0.150 271.7);
+					--color-dot-4: oklch(68.9% 0.164 274.0);
 					--font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
 					--text-meta: 12px;
 					--text-body: 14px;
