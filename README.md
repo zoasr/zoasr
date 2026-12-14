@@ -1,7 +1,7 @@
 <p align="left">
 	<picture>
 		<source srcset="out/topbar-dark.svg" media="(prefers-color-scheme: dark)">
-		<img src="out/topbar-light.svg" width="100%" height="24" alt="zoasr / readme.md, 2,982 contributions">
+		<img src="out/topbar-light.svg" width="100%" height="24" alt="zoasr / readme.md, 3,025 contributions">
 	</picture><br>
 	<a href="https://zoasr-portfolio.pages.dev/">
 		<picture>
@@ -26,7 +26,7 @@
 <p align="left">
 	<picture>
 		<source srcset="out/header-dark.svg" media="(prefers-color-scheme: dark)">
-		<img src="out/header-light.svg" width="100%" height="520" alt="zoasr monogram logo, Full-Stack Web Developer with 5+ years building web apps, dashboards and mobile apps. 2,982 contributions in the last 12 months, drawn in navy.">
+		<img src="out/header-light.svg" width="100%" height="520" alt="zoasr monogram logo, Full-Stack Web Developer with 5+ years building web apps, dashboards and mobile apps. 3,025 contributions in the last 12 months, drawn in navy.">
 	</picture>
 </p>
 
@@ -38,7 +38,7 @@
 	<a href="https://lastfm-viewer.vercel.app/">
 		<picture>
 			<source srcset="out/@lastfm-viewer-dark.svg" media="(prefers-color-scheme: dark)">
-			<img src="out/@lastfm-viewer-light.svg" width="100%" height="76" alt="@lastfm-viewer: scrobble viewers for React, Svelte and Solid. 755 npm downloads per month.">
+			<img src="out/@lastfm-viewer-light.svg" width="100%" height="76" alt="@lastfm-viewer: scrobble viewers for React, Svelte and Solid. 1,583 npm downloads per month.">
 		</picture>
 	</a><br>
 	<a href="https://github.com/zoasr/oversec-stego">
@@ -84,7 +84,7 @@
 	<!--<a href="https://github.com/zoasr/lastfm-ts-api">
 		<picture>
 			<source srcset="out/lastfm-ts-api-dark.svg" media="(prefers-color-scheme: dark)">
-			<img src="out/lastfm-ts-api-light.svg" width="100%" height="60" alt="lastfm-ts-api: maintained fork of the Last.fm API client. 2,437 downloads per month.">
+			<img src="out/lastfm-ts-api-light.svg" width="100%" height="60" alt="lastfm-ts-api: maintained fork of the Last.fm API client. 2,596 downloads per month.">
 		</picture>
 	</a><br>-->
 	<a href="https://github.com/zoasr/task-manager-expo">
